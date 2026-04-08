@@ -142,9 +142,9 @@ This project demonstrates competencies in:
 ## Author
 
 **[Your Name]**
-- M.S. Data Science (in progress) — [Your University]
-- B.S. Data Analytics — University of Richmond
-- [LinkedIn](https://linkedin.com/in/YOUR_PROFILE) | [Email](mailto:your@email.com)
+- M.S. Data Science (in progress) — UVA (2024 - May 2026)
+- B.S. Data Analytics — University of Richmond (2021 - 2023)
+- [LinkedIn](https://www.linkedin.com/in/elisa-delavega-ricardo/) | [Email](elisa.delavegaricardo@richmond.edu)
 
 ## License
 
